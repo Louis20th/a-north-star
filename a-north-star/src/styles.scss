@@ -1,0 +1,82 @@
+@import "bootstrap/scss/bootstrap";
+
+$base-color: #24273a;
+$app-color: #363a4f;
+$text-color: #cad3f5;
+$app-border: #c6a0f6;
+$surface: #6e738d;
+
+* {
+  font-family: "Roboto";
+  color: $text-color;
+  font-weight: 500;
+}
+
+#app {
+  background: $base-color;
+  padding: 12px;
+  border-radius: 10px;
+  height: 100vh;
+  align-content: center;
+  color: #cad3f5;
+}
+
+#app-name {
+  margin: auto;
+  width: 50vw;
+  text-align: center;
+  padding: 10px;
+  color: $text-color;
+  font-size: 2.5em;
+  font-family: "Kumar One"
+}
+
+div .row {
+  border-radius: 10px;
+}
+
+body {
+  background: $base-color;
+}
+
+input[type="text"] {
+  background-color: $surface;
+  }
+
+input[type="text"]:focus {
+  background-color: $surface;
+  border: 1px solid #ee99a0;
+  border-radius: 5px;
+
+}
+
+input {
+  width: auto;
+  border-bottom: 2px solid #ee99a0;
+  border-radius: 5px;
+  color: #cad3f5;
+}
+
+#map {
+  height: 100%;
+  border: 2px solid #c6a0f6;
+  border-radius: 10px 0px 0px 10px;
+}
+
+#ctrls {
+  padding: 10px;
+  background: $app-color;
+  border-width: 2px 2px 2px 0px;
+  border-color: #c6a0f6;
+  border-style: solid;
+  border-radius: 0px 10px 10px 0px;
+}
+
+#map_container {
+  padding-right: 0px;
+  height: 80vh;
+}
+
+.container-lg {
+  background: $base-color;
+}
